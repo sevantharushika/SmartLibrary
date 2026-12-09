@@ -1,70 +1,197 @@
-# Getting Started with Create React App
+# ESP32-Based RFID Smart Library Management System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An IoT-based Smart Library Management System that automates library operations using RFID technology, ESP32, Firebase Realtime Database, and a React-based web application.
 
-## Available Scripts
+## Overview
 
-In the project directory, you can run:
+The **Smart Library Management System** is an individual IoT project developed to simplify and automate library management processes.
 
-### `npm start`
+The system uses RFID technology to identify library users and books, while an ESP32 microcontroller handles hardware-level operations and communicates with Firebase Realtime Database for cloud-based data management.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+A React-based web application provides an interface for managing library information, monitoring borrowing activities, and accessing stored records.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+The project integrates embedded systems, wireless communication, cloud database management, and web development into a unified solution.
 
-### `npm test`
+## Key Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **RFID-Based Identification** – Identifies library users and books through RFID technology.
+- **Automated Record Management** – Handles user, book, borrowing, and return records.
+- **ESP32 Integration** – Uses ESP32 for hardware-level control and communication.
+- **Cloud Database Integration** – Stores and retrieves library information using Firebase Realtime Database.
+- **Web-Based Management Interface** – Provides a React application for managing library operations.
+- **Real-Time Data Communication** – Connects the embedded hardware with the cloud database.
+- **Centralized Data Management** – Maintains library records in a centralized database.
 
-### `npm run build`
+## System Architecture
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+The system consists of three main components:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+1. **Hardware Layer**
+   - ESP32 microcontroller
+   - RFID reader
+   - RFID tags/cards
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. **Cloud Layer**
+   - Firebase Realtime Database
+   - User information
+   - Book information
+   - Borrowing and return records
 
-### `npm run eject`
+3. **Application Layer**
+   - React-based web application
+   - Library record management
+   - User and book management
+   - Borrowing and return monitoring
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Architecture Overview
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```text
+       RFID Cards / Tags
+               |
+               v
+        RFID Reader
+               |
+               v
+             ESP32
+               |
+               v
+       Firebase Realtime
+           Database
+               |
+               v
+        React Web App
+               |
+               v
+       Library Management
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Technologies Used
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+| Category | Technologies |
+|---|---|
+| Microcontroller | ESP32 |
+| Identification | RFID |
+| Database | Firebase Realtime Database |
+| Frontend | React.js |
+| Programming | C/C++, JavaScript |
+| Communication | Wi-Fi |
+| Development | Arduino IDE / Web Development Tools |
 
-## Learn More
+## Project Structure
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The repository contains the embedded firmware, web application, and associated project resources.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```text
+Smart-Library-Management-System/
+│
+├── firmware/
+│   └── ESP32 source code
+│
+├── web-app/
+│   └── React application
+│
+├── documentation/
+│   └── Project documentation
+│
+└── README.md
+```
 
-### Code Splitting
+*The directory structure may be adjusted to match the actual repository.*
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Getting Started
 
-### Analyzing the Bundle Size
+### Prerequisites
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- ESP32 development board
+- Compatible RFID reader and RFID cards/tags
+- Arduino IDE or compatible ESP32 development environment
+- Node.js and npm
+- Firebase project
 
-### Making a Progressive Web App
+### 1. Clone the Repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+git clone <YOUR_REPOSITORY_URL>
+cd Smart-Library-Management-System
+```
 
-### Advanced Configuration
+### 2. Configure Firebase
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+1. Create a Firebase project.
+2. Enable Firebase Realtime Database.
+3. Configure the database connection.
+4. Add the required Firebase configuration to the application and ESP32 firmware.
+5. Configure appropriate database security rules.
 
-### Deployment
+**Important:** Do not commit private credentials, API secrets, or sensitive configuration files to GitHub.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### 3. Configure ESP32
 
-### `npm run build` fails to minify
+1. Open the firmware in your ESP32 development environment.
+2. Install the required libraries.
+3. Configure Wi-Fi credentials.
+4. Configure Firebase connection details.
+5. Connect the RFID reader to the ESP32 according to the hardware configuration.
+6. Upload the firmware to the ESP32.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### 4. Run the Web Application
+
+Navigate to the web application directory:
+
+```bash
+cd web-app
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in the terminal.
+
+## Applications
+
+- Automated library management
+- RFID-based user and book identification
+- Digital borrowing and return tracking
+- Centralized library record management
+- IoT-based information management systems
+
+## Project Information
+
+| Detail | Description |
+|---|---|
+| Project | ESP32-Based RFID Smart Library Management System |
+| Year | 2026 |
+| Project Type | Individual Project |
+| Domain | Embedded Systems / IoT |
+| Status | Implemented; undergoing refinement |
+
+## Future Improvements
+
+- Enhanced user registration and validation.
+- Improved RFID-based transaction handling.
+- Additional access control and authentication mechanisms.
+- Improved error handling and communication reliability.
+- Enhanced dashboard analytics and reporting.
+
+## Author
+
+**Sevan Fernando**
+
+BSc (Hons) in Engineering – Telecommunication  
+Faculty of Engineering, University of Sri Jayewardenepura
+
+- GitHub: [@sevantharushika](https://github.com/sevantharushika)
+- LinkedIn: [Sevan Fernando](https://www.linkedin.com/in/sevan-fernando-6985a9358/)
+
+---
+
+*Developed as an individual project exploring the integration of embedded systems, RFID technology, cloud computing, and web-based application development.*
