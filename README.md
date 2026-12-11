@@ -174,6 +174,8 @@ Open the local URL displayed in the terminal.
 | Domain | Embedded Systems / IoT |
 | Status | Implemented; undergoing refinement |
 
+<img width="1900" height="625" alt="image" src="https://github.com/user-attachments/assets/6cd28793-e372-4577-881d-123c2780ea91" />
+
 ## Future Improvements
 
 - Enhanced user registration and validation.
