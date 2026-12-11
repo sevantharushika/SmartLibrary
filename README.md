@@ -175,7 +175,9 @@ Open the local URL displayed in the terminal.
 | Status | Implemented; undergoing refinement |
 
 <img width="1900" height="625" alt="image" src="https://github.com/user-attachments/assets/6cd28793-e372-4577-881d-123c2780ea91" />
-<img width="710" height="501" alt="image" src="https://github.com/user-attachments/assets/27555c96-5333-4a05-9716-63590d48af4d" />< img width="817" height="502" alt="image" src="https://github.com/user-attachments/assets/f3d24458-6d3a-4a6d-9e2a-1f30b5588aeb" />
+<img width="710" height="501" alt="image" src="https://github.com/user-attachments/assets/27555c96-5333-4a05-9716-63590d48af4d" />
+<img width="817" height="502" alt="image" src="https://github.com/user-attachments/assets/3672c77f-4939-419c-86c5-95b95bde818d" />
+
 
 
 ## Future Improvements
